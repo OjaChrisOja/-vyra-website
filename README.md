@@ -37,7 +37,7 @@ Die E.X.I.T.-Fassung ist als öffentliche Vorschau erreichbar:
 
 https://ojachrisoja.github.io/-vyra-website/
 
-Die Vorschau wird durch den GitHub-Actions-Workflow bei Pushes auf `design-refresh-dec-2026` oder `exit-bilingual-dec-2026` bereitgestellt. Der Workflow kann außerdem manuell gestartet werden.
+Die Vorschau soll durch den GitHub-Actions-Workflow bei Pushes auf `design-refresh-dec-2026` oder `exit-bilingual-dec-2026` bereitgestellt werden. Der Workflow kann außerdem manuell gestartet werden. Der Veröffentlichungsstatus des zweisprachigen Zweigs muss nach jedem neuen Commit anhand des konkreten Actions-Laufs bestätigt werden.
 
 Die Projektverantwortliche Person hat die Vorschau auf einem Smartphone geöffnet und die Startseite sowie die zehn vorgesehenen Seiten auf Erreichbarkeit geprüft. Das bestätigt die grundlegende Aufrufbarkeit auf diesem Gerät, ersetzt aber keine vollständige Browser-, Geräte-, Barrierefreiheits- oder Sicherheitstestreihe.
 
