@@ -13,10 +13,29 @@ a{color:var(--blue);text-underline-offset:4px}a:focus-visible{outline:3px solid 
 body{background:radial-gradient(ellipse at 85% 4%,rgba(183,139,70,.22),transparent 40rem),radial-gradient(ellipse at 4% 76%,rgba(80,104,126,.2),transparent 38rem),linear-gradient(145deg,#111321,#17202d 54%,#090f1a);background-attachment:fixed}
 .hero{background:radial-gradient(ellipse at 12% 15%,rgba(214,174,103,.13),transparent 60%);border-bottom:1px solid rgba(230,196,135,.13)}
 
+
+/* ACCESSIBILITY + MOBILE REFINEMENT */
+.skip-link{position:absolute;left:14px;top:-60px;z-index:100;padding:10px 14px;border-radius:8px;background:var(--gold);color:#101927;font-weight:650;text-decoration:none}
+.skip-link:focus{top:12px}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:4px}
+body{overflow-wrap:break-word}
+@media(max-width:600px){
+  .wrap{width:min(920px,calc(100% - 28px))}
+  .hero{padding:54px 0 30px}
+  .lead{font-size:1.02rem}
+  .panel{padding:18px}
+  .nav{gap:10px;min-height:64px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+
 </style></head>
-<body><header class="top"><div class="wrap nav"><a class="brand" href="index.html">VYRA</a><a class="back" href="index.html">← Zur Startseite</a></div></header>
+<body>
+<a class="skip-link" href="#inhalt">Direkt zum Inhalt</a><header class="top"><div class="wrap nav"><a class="brand" href="index.html">VYRA</a><a class="back" href="index.html">← Zur Startseite</a></div></header>
 <header class="wrap hero"><div class="kicker">VYRA FOUNDATION · AUFTRAG UND UNABHÄNGIGKEIT</div><h1>FOUNDATION – Das offene Fundament</h1><p class="lead">VYRA FOUNDATION beschreibt Auftrag, Unabhängigkeit und die Grenzen des Projekts: freiwillig, offen und ohne Machtmonopol.</p></header>
-<main class="wrap content">
+<main id="inhalt" class="wrap content">
 <div class="panel"><h2>Ein Fundament, keine zentrale Macht</h2><p>VYRA soll einen gemeinsamen Orientierungsrahmen bereitstellen, den Menschen, Gemeinschaften und Organisationen freiwillig nutzen und kritisch weiterentwickeln können. Es beansprucht keine staatliche Autorität und ersetzt weder geltendes Recht noch demokratische Institutionen.</p></div>
 <div class="grid">
 <div class="panel"><h2>Freiwilligkeit</h2><p>Teilnahme und Anwendung beruhen auf informierter, widerrufbarer Entscheidung. VYRA darf nicht als Zwangsinstrument eingesetzt werden.</p></div>
