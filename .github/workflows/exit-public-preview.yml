@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - design-refresh-dec-2026
+      - exit-bilingual-dec-2026
   workflow_dispatch:
 
 permissions:
