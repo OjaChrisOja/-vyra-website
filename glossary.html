@@ -7,8 +7,27 @@
 body{background:radial-gradient(ellipse at 82% 8%,rgba(41,157,157,.22),transparent 42rem),radial-gradient(ellipse at 8% 82%,rgba(48,105,152,.18),transparent 38rem),linear-gradient(145deg,#06141b,#0b2630 58%,#07111b);background-attachment:fixed}
 .hero{background:linear-gradient(120deg,rgba(61,171,166,.1),transparent 72%);border-bottom:1px solid rgba(106,202,194,.13)}
 
-</style></head><body><header class="top"><div class="wrap nav"><a class="brand" href="index.html">VYRA</a><a href="index.html">← Zur Startseite</a></div></header>
-<header class="wrap hero"><div class="kicker">VYRA · GLOSSARY 1.0</div><h1>GLOSSARY 1.0 – Gemeinsame Begriffe</h1><p class="lead">Ein verständliches, versioniertes Begriffsverzeichnis für die VYRA-Grundlagen. Begriffe sollen eindeutig, übersetzbar und im jeweiligen Kontext überprüfbar sein.</p></header><main class="wrap content">
+
+/* ACCESSIBILITY + MOBILE REFINEMENT */
+.skip-link{position:absolute;left:14px;top:-60px;z-index:100;padding:10px 14px;border-radius:8px;background:var(--gold);color:#101927;font-weight:650;text-decoration:none}
+.skip-link:focus{top:12px}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:4px}
+body{overflow-wrap:break-word}
+@media(max-width:600px){
+  .wrap{width:min(920px,calc(100% - 28px))}
+  .hero{padding:54px 0 30px}
+  .lead{font-size:1.02rem}
+  .panel{padding:18px}
+  .nav{gap:10px;min-height:64px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+
+</style></head><body>
+<a class="skip-link" href="#inhalt">Direkt zum Inhalt</a><header class="top"><div class="wrap nav"><a class="brand" href="index.html">VYRA</a><a href="index.html">← Zur Startseite</a></div></header>
+<header class="wrap hero"><div class="kicker">VYRA · GLOSSARY 1.0</div><h1>GLOSSARY 1.0 – Gemeinsame Begriffe</h1><p class="lead">Ein verständliches, versioniertes Begriffsverzeichnis für die VYRA-Grundlagen. Begriffe sollen eindeutig, übersetzbar und im jeweiligen Kontext überprüfbar sein.</p></header><main id="inhalt" class="wrap content">
 <div class="panel"><h2>Wozu ein Glossar?</h2><p>Ein gemeinsamer Rahmen funktioniert nur, wenn zentrale Begriffe möglichst eindeutig verwendet werden. Das Glossar legt Arbeitsdefinitionen fest, dokumentiert Mehrdeutigkeiten und verhindert, dass Begriffe stillschweigend umgedeutet werden.</p></div>
 <div class="grid">
 <div class="panel"><h2>Grundbegriffe</h2><dl><dt class="term">CORE</dt><dd>Der geschützte Satz grundlegender Schutzverpflichtungen.</dd><dt class="term">Foundation</dt><dd>Auftrag, Zweck und institutionelle Unabhängigkeit des VYRA-Rahmens.</dd><dt class="term">Governance</dt><dd>Regeln für Zuständigkeit, Kontrolle, Rechenschaft und Einspruch.</dd><dt class="term">Modul</dt><dd>Ein thematischer Anwendungsbereich, der an den CORE gebunden bleibt.</dd></dl></div>
