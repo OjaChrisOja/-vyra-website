@@ -23,6 +23,10 @@ Die Startseite liegt in `index.html`. Die Website umfasst:
 
 Die Inhaltsseiten haben eigene visuelle Akzente. Das Layout ist responsiv und enthält grundlegende Tastatur-Fokuszustände sowie Sprunglinks zum Hauptinhalt.
 
+## Zweisprachige Website
+
+Der Arbeitszweig `exit-bilingual-dec-2026` enthält eine englische Fassung der zehn Website-Seiten unter `en/`. Die deutsche Fassung bleibt die Standardversion. Die Sprachumschaltung führt zwischen den jeweiligen deutschen und englischen Seiten. Die englischen Rechtstexte sind Übersetzungshilfen; für rechtliche Zwecke ist die deutsche Fassung maßgeblich und beide Texte müssen vor einer Veröffentlichung fachlich geprüft werden.
+
 ## PROJEKT RESONANZ
 
 Resonanz ist als sozialer Bereich innerhalb von E.X.I.T. vorgesehen. Die Leitlinien sind respektvoller Austausch, freiwillige Teilnahme, Privatsphäre, klare Moderation und KI-Unterstützung nur auf ausdrückliche Anfrage. Die Website beschreibt derzeit das Zielbild; sie stellt keine bereits produktiv verfügbaren Plattformfunktionen dar.
@@ -33,7 +37,7 @@ Die E.X.I.T.-Fassung ist als öffentliche Vorschau erreichbar:
 
 https://ojachrisoja.github.io/-vyra-website/
 
-Die Vorschau wird durch den GitHub-Actions-Workflow bei Pushes auf `design-refresh-dec-2026` bereitgestellt. Der Workflow kann außerdem manuell gestartet werden.
+Die Vorschau wird durch den GitHub-Actions-Workflow bei Pushes auf `design-refresh-dec-2026` oder `exit-bilingual-dec-2026` bereitgestellt. Der Workflow kann außerdem manuell gestartet werden.
 
 Die Projektverantwortliche Person hat die Vorschau auf einem Smartphone geöffnet und die Startseite sowie die zehn vorgesehenen Seiten auf Erreichbarkeit geprüft. Das bestätigt die grundlegende Aufrufbarkeit auf diesem Gerät, ersetzt aber keine vollständige Browser-, Geräte-, Barrierefreiheits- oder Sicherheitstestreihe.
 
