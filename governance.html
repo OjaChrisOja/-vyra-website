@@ -13,10 +13,29 @@ a{color:var(--blue);text-underline-offset:4px}a:focus-visible{outline:3px solid 
 body{background:radial-gradient(ellipse at 78% 12%,rgba(91,100,178,.25),transparent 42rem),radial-gradient(ellipse at 8% 88%,rgba(43,112,148,.17),transparent 38rem),linear-gradient(145deg,#080f20,#121a34 58%,#080d19);background-attachment:fixed}
 .hero{background:linear-gradient(90deg,rgba(105,116,194,.11),transparent 70%);border-bottom:1px solid rgba(157,165,230,.14)}
 
+
+/* ACCESSIBILITY + MOBILE REFINEMENT */
+.skip-link{position:absolute;left:14px;top:-60px;z-index:100;padding:10px 14px;border-radius:8px;background:var(--gold);color:#101927;font-weight:650;text-decoration:none}
+.skip-link:focus{top:12px}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:4px}
+body{overflow-wrap:break-word}
+@media(max-width:600px){
+  .wrap{width:min(920px,calc(100% - 28px))}
+  .hero{padding:54px 0 30px}
+  .lead{font-size:1.02rem}
+  .panel{padding:18px}
+  .nav{gap:10px;min-height:64px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+
 </style></head>
-<body><header class="top"><div class="wrap nav"><a class="brand" href="index.html">VYRA</a><a class="back" href="index.html">← Zur Startseite</a></div></header>
+<body>
+<a class="skip-link" href="#inhalt">Direkt zum Inhalt</a><header class="top"><div class="wrap nav"><a class="brand" href="index.html">VYRA</a><a class="back" href="index.html">← Zur Startseite</a></div></header>
 <header class="wrap hero"><div class="kicker">VYRA GOVERNANCE · KONTROLLE UND RECHENSCHAFT</div><h1>GOVERNANCE – Kontrolle und Verantwortung</h1><p class="lead">VYRA GOVERNANCE skizziert unabhängige Funktionen, klare Zuständigkeiten und überprüfbare Entscheidungen statt Machtkonzentration.</p></header>
-<main class="wrap content">
+<main id="inhalt" class="wrap content">
 <div class="panel"><h2>Warum Governance?</h2><p>Ein ethischer Rahmen ist nur glaubwürdig, wenn auch seine eigene Anwendung kontrolliert wird. Governance soll Macht begrenzen, Interessenkonflikte sichtbar machen und wirksame Beschwerde- und Prüfwege ermöglichen.</p></div>
 <div class="grid">
 <div class="panel"><h2>Foundation Council</h2><p>Hütet Auftrag, Unabhängigkeit und langfristige Ausrichtung. Darf den Schutzkern nicht eigenmächtig verändern.</p></div>
