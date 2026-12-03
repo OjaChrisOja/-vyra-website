@@ -24,12 +24,13 @@ Resonanz ist als sozialer Bereich innerhalb von VYRA vorgesehen. Die Leitlinien 
 
 ## GitHub Pages veröffentlichen
 
-1. Im Repository **Settings → Pages** öffnen.
-2. Unter **Build and deployment** die Bereitstellung über **Deploy from a branch** wählen.
-3. Als Branch `main` und als Ordner `/ (root)` auswählen.
-4. Speichern und den von GitHub angezeigten Veröffentlichungsstatus abwarten.
+Die Website verwendet derzeit den GitHub-Actions-Workflow **pages build and deployment**. Der letzte Build- und Deploy-Lauf (Commit `e19b464297c4e7ebe6d4ebb00b2ee295e233bd23`) wurde am 3. Dezember 2026 von GitHub mit `success` abgeschlossen.
 
-Die Startdatei `index.html` liegt im Repository-Hauptverzeichnis. Eine erfolgreiche Veröffentlichung muss anschließend über die von GitHub angezeigte Pages-Adresse im Browser geprüft werden.
+Für die Konfiguration im Repository unter **Settings → Pages → Build and deployment** die Quelle **GitHub Actions** verwenden. Bei Änderungen auf `main` wird der Pages-Workflow automatisch gestartet. Die erwartete Projektadresse lautet:
+
+https://ojachrisoja.github.io/-vyra-website/
+
+Ein erfolgreicher Workflow bestätigt den Build und die Übergabe an GitHub Pages. Die tatsächliche Erreichbarkeit und Darstellung müssen zusätzlich in einem normalen Browser geprüft werden.
 
 ## Entwicklungsstatus
 
