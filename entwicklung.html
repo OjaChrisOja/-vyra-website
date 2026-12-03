@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08111f">
+  <meta name="description" content="Technischer Entwicklungsstand von VYRA: vorhandene Prototyp-Bausteine, offene Arbeiten und notwendige unabhängige Prüfungen.">
+  <title>Technische Entwicklung · VYRA</title>
+  <style>
+    :root{color-scheme:dark;--bg:#07101d;--surface:#0d1b2c;--line:rgba(180,207,235,.16);--text:#f1f5fa;--muted:#b6c4d5;--gold:#e6d3a0;--blue:#91bde5;--green:#9bc9ad;--amber:#e5c27e}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(35,83,125,.16),transparent 34rem),var(--bg);color:var(--text);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:var(--blue);text-underline-offset:4px}a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+    .wrap{width:min(960px,calc(100% - 36px));margin:auto}.top{border-bottom:1px solid var(--line);background:rgba(7,16,29,.92)}.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{color:var(--gold);letter-spacing:.22em;text-decoration:none;font-weight:650}
+    .hero{padding:68px 0 34px}.kicker{color:var(--blue);font-size:.75rem;letter-spacing:.2em;text-transform:uppercase}.hero h1{font-size:clamp(2.2rem,7vw,4rem);line-height:1.1;letter-spacing:-.04em;font-weight:520;color:var(--gold);margin:14px 0}.lead{font-size:1.12rem;color:var(--muted);max-width:780px}
+    main{padding:12px 0 84px}.panel{background:linear-gradient(145deg,rgba(20,39,61,.96),rgba(11,25,42,.96));border:1px solid var(--line);border-radius:18px;padding:24px;margin:16px 0}.panel h2{color:var(--gold);font-size:1.25rem;font-weight:560;margin:0 0 8px}.panel h3{font-size:1.02rem;margin:18px 0 5px}.panel p,.panel li{color:var(--muted)}.panel ul{padding-left:1.25rem}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}.grid .panel{margin:0}.tag{display:inline-block;font-size:.75rem;letter-spacing:.04em;border:1px solid var(--line);border-radius:999px;padding:3px 9px;margin-bottom:10px;color:var(--blue)}.tag.done{color:var(--green);border-color:rgba(155,201,173,.4)}.tag.open{color:var(--amber);border-color:rgba(229,194,126,.4)}
+    .notice{border-left:3px solid var(--amber);padding:14px 18px;background:rgba(229,194,126,.06);color:var(--muted);margin:24px 0}.small{font-size:.9rem;color:var(--muted)}footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:.9rem}
+    @media(max-width:600px){.hero{padding-top:48px}.panel{padding:20px}}
+  </style>
+</head>
+<body>
+  <header class="top"><div class="wrap nav"><a class="brand" href="index.html">VYRA</a><a href="index.html">← Zur Startseite</a></div></header>
+  <header class="wrap hero">
+    <div class="kicker">Technischer Entwicklungsstand · Arbeitsübersicht</div>
+    <h1>Vom Grundsatz zum überprüfbaren System.</h1>
+    <p class="lead">Diese Seite trennt nachvollziehbar zwischen bereits vorhandenen Prototyp-Bausteinen, laufenden Entwicklungsaufgaben und Anforderungen, die vor einem realen Produktivbetrieb noch erfüllt werden müssen.</p>
+  </header>
+  <main class="wrap">
+    <section class="panel">
+      <span class="tag done">Bestätigt</span>
+      <h2>1. Öffentliche Projektwebsite</h2>
+      <p>Die VYRA-Website ist über GitHub Pages veröffentlicht. Der erfolgreiche Deployment-Lauf wurde am 3. Dezember 2026 bestätigt; die Erreichbarkeit wurde anschließend im Browser durch den Projektverantwortlichen geprüft.</p>
+    </section>
+
+    <section>
+      <h2>2. Technische Prototyp-Bausteine</h2>
+      <p class="small">Die folgenden Punkte sind im Repository <a href="https://github.com/OjaChrisOja/vyra-foundation-prototype">vyra-foundation-prototype</a> dokumentiert. Das Vorhandensein von Code und Tests ist kein Nachweis für Produktionssicherheit.</p>
+      <div class="grid">
+        <article class="panel"><span class="tag done">Im Repository vorhanden</span><h3>Regelprüfung und Eingabegrenzen</h3><p>Ein Policy-Helper prüft Operationsanfragen, Regelwerksstruktur, Berechtigungszuordnungen und begrenzte Eingabeformate. Unbekannte Aktionen führen zu REVIEW; REVIEW erlaubt keine Ausführung.</p></article>
+        <article class="panel"><span class="tag done">Im Repository vorhanden</span><h3>Versioniertes Schema</h3><p>Ein JSON-Schema 2020-12 beschreibt das Operationsformat. Die README dokumentiert die Validierung mit Ajv und Formatprüfungen in der CI.</p></article>
+        <article class="panel"><span class="tag done">Im Repository vorhanden</span><h3>Signierte Regelwerke</h3><p>Ed25519-Signatur- und Integritätsprüfungen für Regelwerksdaten sowie ein einfacher Schlüsselregister-Baustein mit Gültigkeits- und Widerrufsprüfung sind implementiert.</p></article>
+        <article class="panel"><span class="tag done">Im Repository vorhanden</span><h3>Menschliche Freigaben</h3><p>Ein Verifikationsbaustein bindet Freigaben kryptografisch an konkrete Vorgänge, Identität, Zweck, Berechtigungen, Gültigkeitsfenster und Einmal-Challenge.</p></article>
+        <article class="panel"><span class="tag done">Referenzimplementierung</span><h3>Wiederholungsschutz und PostgreSQL</h3><p>Ein PostgreSQL-Referenzadapter unterstützt atomare Challenge-Verbrauchslogik, Ausführungs- und Outbox-Datensätze sowie reservierte Worker-Aufträge. Er ist ausdrücklich noch kein Produktiv-Executor.</p></article>
+        <article class="panel"><span class="tag done">Tests dokumentiert</span><h3>Automatisierte Testbasis</h3><p>Das Repository enthält Node-Testfälle und eine GitHub-Actions-Konfiguration. Die README beschreibt CI-Läufe mit Node.js 20 und 22 sowie PostgreSQL-16-Integrationstests. Ein aktueller erfolgreicher Lauf wird auf dieser Seite nicht behauptet.</p></article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>3. Noch offene technische Voraussetzungen</h2>
+      <span class="tag open">Nicht als produktiv umgesetzt bestätigt</span>
+      <ul>
+        <li>Separater, abgesicherter Identitäts- und Freigabedienst mit phishing-resistenter Anmeldung und Mehrparteien-Governance.</li>
+        <li>Geschützte Verwahrung, Verteilung, Rotation und Widerruf von Signaturschlüsseln.</li>
+        <li>Gesteuerter Freigabeprozess gegen unautorisierte Änderungen und Rücksetzen auf ältere Regelwerksversionen.</li>
+        <li>Durchsetzung der Entscheidungen direkt an einer geschützten Dienstgrenze.</li>
+        <li>Produktiver Worker mit zielsystemspezifischer Idempotenz, Wiederherstellung und Abgleich externer Seiteneffekte.</li>
+        <li>Dauerhafte, manipulationsnachweisbare Audit-Protokolle sowie Verfahren für Vorfälle und Notfallmaßnahmen.</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>4. Prüfungen vor einem Produktivbetrieb</h2>
+      <span class="tag open">Ausstehend</span>
+      <p>Erforderlich sind unabhängige Sicherheits- und Datenschutzprüfungen, Rechtsprüfung, Barrierefreiheits- und Praxistests sowie dokumentierte Freigabekriterien. Tests eines Prototyps belegen nur das konkret getestete Verhalten und ersetzen kein unabhängiges Audit.</p>
+    </section>
+
+    <section class="panel">
+      <h2>5. Nächste sinnvolle Reihenfolge</h2>
+      <ol>
+        <li>Vorhandene Tests und CI-Läufe vollständig nachvollziehen und reproduzierbar dokumentieren.</li>
+        <li>Bedrohungsmodell und Vertrauensgrenzen gegen die tatsächliche Implementierung abgleichen.</li>
+        <li>Identitätsdienst, Schlüsselverwaltung und Freigabeprozess spezifizieren.</li>
+        <li>Geschützte Ausführungsgrenze und Audit-Speicherung entwerfen und separat testen.</li>
+        <li>Erst danach unabhängige Prüfung und begrenzten Pilotbetrieb vorbereiten.</li>
+      </ol>
+      <p class="small">Leitprinzip: Schutzfunktionen dürfen nicht durch Updates, Erweiterungen oder unbeabsichtigte Umgehung abgeschaltet werden. Jede Änderung muss nachvollziehbar, prüfbar und menschlich verantwortbar bleiben.</p>
+    </section>
+
+    <div class="notice"><strong>Transparenzhinweis:</strong> Dies ist eine Arbeitsübersicht auf Basis der derzeit dokumentierten Repository-Inhalte. Sie ist weder eine Zertifizierung noch eine Sicherheitsgarantie oder eine Aussage über einen bereits laufenden Produktivbetrieb.</div>
+    <p><a href="https://github.com/OjaChrisOja/vyra-foundation-prototype">Technischen Quellcode und Dokumentation ansehen ↗</a></p>
+  </main>
+  <footer><div class="wrap"><strong>VYRA</strong><p>A Foundation for Everything · Technische Arbeitsübersicht</p><p><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p></div></footer>
+</body>
+</html>
