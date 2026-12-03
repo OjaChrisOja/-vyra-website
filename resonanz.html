@@ -13,10 +13,29 @@ a{color:var(--blue);text-underline-offset:4px}a:focus-visible{outline:3px solid 
 body{background:radial-gradient(ellipse at 18% 10%,rgba(172,105,166,.2),transparent 40rem),radial-gradient(ellipse at 84% 72%,rgba(56,156,174,.22),transparent 40rem),linear-gradient(145deg,#100d20,#102333 58%,#080f1c);background-attachment:fixed}
 .hero{background:radial-gradient(ellipse at 55% 0%,rgba(184,123,185,.13),transparent 65%);border-bottom:1px solid rgba(188,151,205,.14)}
 
+
+/* ACCESSIBILITY + MOBILE REFINEMENT */
+.skip-link{position:absolute;left:14px;top:-60px;z-index:100;padding:10px 14px;border-radius:8px;background:var(--gold);color:#101927;font-weight:650;text-decoration:none}
+.skip-link:focus{top:12px}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:4px}
+body{overflow-wrap:break-word}
+@media(max-width:600px){
+  .wrap{width:min(920px,calc(100% - 28px))}
+  .hero{padding:54px 0 30px}
+  .lead{font-size:1.02rem}
+  .panel{padding:18px}
+  .nav{gap:10px;min-height:64px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+
 </style></head>
-<body><header class="top"><div class="wrap nav"><a class="brand" href="index.html">VYRA</a><a class="back" href="index.html">← Zur Startseite</a></div></header>
+<body>
+<a class="skip-link" href="#inhalt">Direkt zum Inhalt</a><header class="top"><div class="wrap nav"><a class="brand" href="index.html">VYRA</a><a class="back" href="index.html">← Zur Startseite</a></div></header>
 <header class="wrap hero"><div class="kicker">PROJEKT RESONANZ · MENSCHLICHE VERBINDUNG</div><h1>RESONANZ – Verbindung schaffen</h1><p class="lead">PROJEKT RESONANZ ist die soziale Dimension von VYRA: ein digitaler Begegnungsraum, der menschliche Verbindung und hilfreiches Handeln fördern soll.</p></header>
-<main class="wrap content">
+<main id="inhalt" class="wrap content">
 <div class="panel"><h2>Menschen verbinden – nicht Aufmerksamkeit ausbeuten</h2><p>Resonanz soll einen sozialen Raum schaffen, in dem Menschen respektvoll miteinander sprechen, gemeinsame Interessen entdecken und Unterstützung finden können. Erfolg soll nicht allein an Klicks, Reichweite oder verbrachter Bildschirmzeit gemessen werden.</p></div>
 <div class="grid">
 <div class="panel"><h2>Offene Begegnung</h2><p>Menschen können Themen, Gedanken und Interessen teilen und freiwillig miteinander in Kontakt treten.</p></div>
