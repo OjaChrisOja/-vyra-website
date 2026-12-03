@@ -13,10 +13,29 @@ a{color:var(--blue);text-underline-offset:4px}a:focus-visible{outline:3px solid 
 body{background:radial-gradient(ellipse at 12% 8%,rgba(26,118,180,.28),transparent 42rem),radial-gradient(ellipse at 92% 78%,rgba(35,65,125,.22),transparent 38rem),linear-gradient(155deg,#06101f,#091b31 58%,#050c19);background-attachment:fixed}
 .hero{background:linear-gradient(115deg,rgba(22,102,153,.12),transparent 65%);border-bottom:1px solid rgba(105,190,235,.12)}
 
+
+/* ACCESSIBILITY + MOBILE REFINEMENT */
+.skip-link{position:absolute;left:14px;top:-60px;z-index:100;padding:10px 14px;border-radius:8px;background:var(--gold);color:#101927;font-weight:650;text-decoration:none}
+.skip-link:focus{top:12px}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:4px}
+body{overflow-wrap:break-word}
+@media(max-width:600px){
+  .wrap{width:min(920px,calc(100% - 28px))}
+  .hero{padding:54px 0 30px}
+  .lead{font-size:1.02rem}
+  .panel{padding:18px}
+  .nav{gap:10px;min-height:64px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+
 </style></head>
-<body><header class="top"><div class="wrap nav"><a class="brand" href="index.html">VYRA</a><a class="back" href="index.html">← Zur Startseite</a></div></header>
+<body>
+<a class="skip-link" href="#inhalt">Direkt zum Inhalt</a><header class="top"><div class="wrap nav"><a class="brand" href="index.html">VYRA</a><a class="back" href="index.html">← Zur Startseite</a></div></header>
 <header class="wrap hero"><div class="kicker">VYRA CORE · SCHUTZPRINZIPIEN</div><h1>CORE – Der geschützte Kern</h1><p class="lead">Der VYRA CORE beschreibt grundlegende Schutzprinzipien für Würde, Freiheit, Leben, Rechte und verantwortungsvolle Technologie.</p></header>
-<main class="wrap content">
+<main id="inhalt" class="wrap content">
 <div class="panel"><h2>Wozu dient der CORE?</h2><p>Der CORE ist der normative Bezugspunkt des VYRA-Rahmens. Er soll sicherstellen, dass technische und organisatorische Weiterentwicklung grundlegende Schutzpflichten nicht stillschweigend entfernt, abschwächt oder umgeht.</p></div>
 <div class="grid">
 <div class="panel"><h2>Menschenwürde und Freiheit</h2><p>Jeder Mensch besitzt gleiche Würde. Selbstbestimmung, Gleichheit, freie Meinungsäußerung und faire Verfahren müssen geachtet werden.</p></div>
