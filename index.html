@@ -45,7 +45,10 @@
     .nav-links { display: flex; align-items: center; gap: clamp(12px, 2.2vw, 26px); }
     .nav-links a { color: var(--muted); font-size: .88rem; text-decoration: none; transition: color .2s ease; }
     .nav-links a:hover { color: var(--gold); }
-    .nav-links .nav-cta { color: var(--gold); border: 1px solid rgba(230,211,160,.55); padding: 7px 13px; border-radius: 999px; }\n    .page-links { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }\n    .page-links a { color:var(--blue); border:1px solid var(--line); border-radius:999px; padding:9px 15px; text-decoration:none; font-size:.9rem; }\n    .page-links a:hover { border-color:rgba(230,211,160,.6); color:var(--gold); }
+    .nav-links .nav-cta { color: var(--gold); border: 1px solid rgba(230,211,160,.55); padding: 7px 13px; border-radius: 999px; }
+    .page-links { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }
+    .page-links a { color:var(--blue); border:1px solid var(--line); border-radius:999px; padding:9px 15px; text-decoration:none; font-size:.9rem; }
+    .page-links a:hover { border-color:rgba(230,211,160,.6); color:var(--gold); }
     .menu-toggle { display: none; border: 1px solid var(--line); color: var(--text); background: var(--surface); padding: 9px 12px; border-radius: 10px; font: inherit; }
     .hero { min-height: min(790px, calc(100svh - 72px)); display: grid; place-items: center; position: relative; overflow: hidden; text-align: center; padding: 100px 20px 115px; }
     .hero::before, .hero::after { content: ""; position: absolute; border: 1px solid rgba(145,189,229,.13); border-radius: 50%; width: min(76vw, 780px); aspect-ratio: 1; pointer-events: none; }
@@ -201,7 +204,8 @@
         <article class="card resonanz"><h3>Privatsphäre und Kontrolle</h3><p>Menschen bestimmen über ihre Angaben, Sichtbarkeit und Teilnahme. Datensparsamkeit ist Grundanforderung.</p></article>
         <article class="card resonanz"><h3>Der Butterfly Effect</h3><p>Kleine hilfreiche Handlungen können Kreise ziehen. Konstruktive Beiträge und konkrete Unterstützung sollen sichtbar werden.</p></article>
       </div>
-      <div class="page-links"><a href="resonanz.html">Resonanz-Konzept im Detail →</a></div>\n      <p class="small">Entwicklungsstand: Resonanz ist in die Projektvision integriert. Die beschriebenen Funktionen sind Zielbild und noch keine Behauptung über bereits verfügbare Produktionsfunktionen.</p>
+      <div class="page-links"><a href="resonanz.html">Resonanz-Konzept im Detail →</a></div>
+      <p class="small">Entwicklungsstand: Resonanz ist in die Projektvision integriert. Die beschriebenen Funktionen sind Zielbild und noch keine Behauptung über bereits verfügbare Produktionsfunktionen.</p>
     </section>
 
     <section id="entwicklung">
@@ -214,6 +218,15 @@
         <div class="step"><span>Schritt 01</span><h3>Grundlagen festigen</h3><p>CORE, Begriffe, Zuständigkeiten und Schutzprinzipien konsistent dokumentieren.</p></div>
         <div class="step"><span>Schritt 02</span><h3>Technisch nachweisen</h3><p>Prototypen, automatisierte Tests, nachvollziehbare Entscheidungen und sichere Grenzen entwickeln.</p></div>
         <div class="step"><span>Schritt 03</span><h3>Unabhängig prüfen</h3><p>Sicherheits-, Datenschutz-, Rechts- und Praxistests durch unabhängige Stellen vorbereiten.</p></div>
+      </div>
+      <div class="page-links" aria-label="VYRA-Dokumentation">
+        <a href="core.html">CORE →</a>
+        <a href="foundation.html">FOUNDATION →</a>
+        <a href="governance.html">GOVERNANCE →</a>
+        <a href="resonanz.html">RESONANZ →</a>
+        <a href="glossary.html">GLOSSARY 1.0 →</a>
+        <a href="conformity.html">CONFORMITY FRAMEWORK 1.0 →</a>
+        <a href="prototype.html">FOUNDATION PROTOTYPE 1.0 →</a>
       </div>
       <div class="statement" style="margin-top:30px">
         <strong>Protect the Core.<br>Adapt Everything Else.</strong>
