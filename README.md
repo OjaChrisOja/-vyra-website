@@ -1,6 +1,6 @@
 # VYRA — A Foundation for Everything
 
-Offizielle Website und öffentliche Projektübersicht für VYRA.
+Öffentliche Projektübersicht und Website für VYRA.
 
 ## Projektidee
 
@@ -8,13 +8,15 @@ VYRA ist als offenes, freiwilliges und unabhängiges Orientierungs- und Integrat
 
 ## Website
 
-Die Startseite liegt in `index.html`. Sie enthält die Bereiche:
+Die Startseite liegt in `index.html`. Sie enthält:
 
-- Vision und Fundament
-- Technologie, Sicherheit und Wissen
-- Mensch, Leben und Gesellschaft
-- PROJEKT RESONANZ als geplanter sozialer Begegnungsraum
-- Zusammenarbeit und Zukunft
+- Vision und Grundprinzipien
+- VYRA FOUNDATION, CHARTER, CONSTITUTION, CORE und GOVERNANCE
+- Themenbereiche für Mensch, Leben, Frieden, Technologie, Wissen, Wirtschaft und Gemeinwohl
+- PROJEKT RESONANZ als geplanten sozialen Begegnungsraum
+- Entwicklungsweg und direkte Links zu den öffentlichen Projekt-Repositories
+
+Die Seite nutzt responsives Layout, eine mobile Navigation, Tastatur-Fokuszustände, einen Sprunglink zum Hauptinhalt und berücksichtigt reduzierte Bewegungseinstellungen.
 
 ## PROJEKT RESONANZ
 
@@ -31,12 +33,13 @@ Die Startdatei `index.html` liegt im Repository-Hauptverzeichnis. Eine erfolgrei
 
 ## Entwicklungsstatus
 
-- [x] Kanonische Startdatei `index.html` angelegt
-- [x] Resonanz-Konzept in die Website-Navigation und Startseite integriert
+- [x] Kanonische Startseite überarbeitet
+- [x] Resonanz-Konzept in Navigation und Startseite integriert
+- [x] Mobile Navigation und grundlegende Tastaturzugänglichkeit ergänzt
 - [x] Projekt- und Veröffentlichungsinformationen dokumentiert
 - [ ] GitHub-Pages-Bereitstellung im Repository bestätigen
-- [ ] Mobile Darstellung und Barrierefreiheit praktisch testen
+- [ ] Darstellung auf realen Mobilgeräten und Screenreadern praktisch testen
 - [ ] Resonanz-Funktionen technisch spezifizieren und implementieren
-- [ ] VYRA-Foundation-Prototyp mit CORE-Regeln und überprüfbaren Tests entwickeln
+- [ ] VYRA-Foundation-Prototyp unabhängig sicherheitsprüfen
 
 **Wichtig:** Konzeptbeschreibungen sind keine technischen Sicherheitsnachweise. Vor einem öffentlichen Produktivbetrieb sind unabhängige Sicherheits-, Datenschutz- und Funktionstests erforderlich.
