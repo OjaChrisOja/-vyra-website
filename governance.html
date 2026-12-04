@@ -2,16 +2,44 @@
 <html lang="de">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#08111f">
-<meta name="description" content="VYRA GOVERNANCE skizziert unabhängige Funktionen, klare Zuständigkeiten und überprüfbare Entscheidungen statt Machtkonzentration."><title>GOVERNANCE – Kontrolle und Verantwortung · VYRA</title>
+<meta name="description" content="E.X.I.T. GOVERNANCE skizziert unabhängige Funktionen, klare Zuständigkeiten und überprüfbare Entscheidungen statt Machtkonzentration."><title>GOVERNANCE – Kontrolle und Verantwortung · E.X.I.T.</title>
 <style>
 :root{color-scheme:dark;--bg:#07101d;--surface:#0d1b2c;--line:rgba(180,207,235,.16);--text:#f1f5fa;--muted:#b6c4d5;--gold:#e6d3a0;--blue:#91bde5}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(35,83,125,.16),transparent 34rem),var(--bg);color:var(--text);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
 a{color:var(--blue);text-underline-offset:4px}a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
 .wrap{width:min(920px,calc(100% - 36px));margin:auto}.top{border-bottom:1px solid var(--line);background:rgba(7,16,29,.92)}.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{color:var(--gold);letter-spacing:.22em;text-decoration:none;font-weight:650}.back{font-size:.9rem}.hero{padding:76px 0 42px}.kicker{color:var(--blue);font-size:.75rem;letter-spacing:.2em;text-transform:uppercase}.hero h1{font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.08;letter-spacing:-.04em;font-weight:520;color:var(--gold);margin:14px 0}.lead{font-size:1.15rem;color:var(--muted);max-width:760px}.content{padding:18px 0 90px}.panel{background:linear-gradient(145deg,rgba(20,39,61,.96),rgba(11,25,42,.96));border:1px solid var(--line);border-radius:18px;padding:24px;margin:16px 0}.panel h2{color:var(--gold);font-size:1.25rem;font-weight:560;margin:0 0 8px}.panel p,.panel li{color:var(--muted)}.panel ul{padding-left:1.2rem}.notice{border-left:3px solid var(--gold);padding:14px 18px;background:rgba(230,211,160,.06);color:var(--muted);margin:28px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}.grid .panel{margin:0}footer{border-top:1px solid var(--line);padding:30px 0 42px;color:var(--muted);font-size:.88rem}footer a{margin-right:14px}@media(max-width:600px){.hero{padding-top:55px}.panel{padding:20px}}
+
+/* VISUAL IDENTITY — GOVERNANCE: structured indigo architecture */
+body{background:radial-gradient(ellipse at 78% 12%,rgba(91,100,178,.25),transparent 42rem),radial-gradient(ellipse at 8% 88%,rgba(43,112,148,.17),transparent 38rem),linear-gradient(145deg,#080f20,#121a34 58%,#080d19);background-attachment:fixed}
+.hero{background:linear-gradient(90deg,rgba(105,116,194,.11),transparent 70%);border-bottom:1px solid rgba(157,165,230,.14)}
+
+
+/* ACCESSIBILITY + MOBILE REFINEMENT */
+.skip-link{position:absolute;left:14px;top:-60px;z-index:100;padding:10px 14px;border-radius:8px;background:var(--gold);color:#101927;font-weight:650;text-decoration:none}
+.skip-link:focus{top:12px}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:4px}
+body{overflow-wrap:break-word}
+@media(max-width:600px){
+  .wrap{width:min(920px,calc(100% - 28px))}
+  .hero{padding:54px 0 30px}
+  .lead{font-size:1.02rem}
+  .panel{padding:18px}
+  .nav{gap:10px;min-height:64px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+
+
+/* E.X.I.T. visual identity: dedicated page atmosphere */
+:root{--gold:#d0c1ff;--blue:#a99aef;--line:rgba(169,154,239,.23)}
+body{background:radial-gradient(ellipse at 80% 0%,rgba(104,76,184,.24),transparent 36rem),radial-gradient(ellipse at 8% 70%,rgba(56,54,132,.16),transparent 30rem),#0b0918;background-attachment:fixed}
 </style></head>
-<body><header class="top"><div class="wrap nav"><a class="brand" href="index.html">VYRA</a><a class="back" href="index.html">← Zur Startseite</a></div></header>
-<header class="wrap hero"><div class="kicker">VYRA GOVERNANCE · KONTROLLE UND RECHENSCHAFT</div><h1>GOVERNANCE – Kontrolle und Verantwortung</h1><p class="lead">VYRA GOVERNANCE skizziert unabhängige Funktionen, klare Zuständigkeiten und überprüfbare Entscheidungen statt Machtkonzentration.</p></header>
-<main class="wrap content">
+<body>
+<a class="skip-link" href="#inhalt">Direkt zum Inhalt</a><header class="top"><div class="wrap nav"><a class="brand" href="index.html">E.X.I.T.</a><a class="back" href="index.html">← Zur Startseite</a></div></header>
+<header class="wrap hero"><div class="kicker">E.X.I.T. GOVERNANCE · KONTROLLE UND RECHENSCHAFT</div><h1>GOVERNANCE – Kontrolle und Verantwortung</h1><p class="lead">E.X.I.T. GOVERNANCE skizziert unabhängige Funktionen, klare Zuständigkeiten und überprüfbare Entscheidungen statt Machtkonzentration.</p></header>
+<main id="inhalt" class="wrap content">
 <div class="panel"><h2>Warum Governance?</h2><p>Ein ethischer Rahmen ist nur glaubwürdig, wenn auch seine eigene Anwendung kontrolliert wird. Governance soll Macht begrenzen, Interessenkonflikte sichtbar machen und wirksame Beschwerde- und Prüfwege ermöglichen.</p></div>
 <div class="grid">
 <div class="panel"><h2>Foundation Council</h2><p>Hütet Auftrag, Unabhängigkeit und langfristige Ausrichtung. Darf den Schutzkern nicht eigenmächtig verändern.</p></div>
@@ -23,5 +51,5 @@ a{color:var(--blue);text-underline-offset:4px}a:focus-visible{outline:3px solid 
 <div class="panel"><h2>Sieben Pflichten</h2><ul><li>Integrität – Regeln und Zusagen einhalten.</li><li>Respekt – Würde und unterschiedliche Perspektiven achten.</li><li>Verantwortung – Folgen erkennen und Zuständigkeit übernehmen.</li><li>Fairness – nachvollziehbar und ohne willkürliche Bevorzugung handeln.</li><li>Transparenz – Entscheidungen und Änderungen erklären.</li><li>Fehlerkultur – Fehler offenlegen, korrigieren und daraus lernen.</li><li>Voraussicht – langfristige Risiken und Folgen berücksichtigen.</li></ul></div>
 <div class="panel"><h2>Kontrolle statt Selbstbestätigung</h2><p>Keine Funktion darf zugleich allein Regeln setzen, ihre Einhaltung bewerten und Beschwerden abschließend entscheiden. Rollen, Interessenkonflikte, Amtszeiten, Abberufung, Einspruch und externe Prüfung müssen in einem späteren Governance-Regelwerk konkret festgelegt werden.</p></div>
 <div class="panel"><h2>Offene Arbeit</h2><p>Die vorgeschlagene Struktur ist ein Konzeptentwurf. Sie ist noch keine eingesetzte Organisation und besitzt keine rechtliche oder staatliche Entscheidungsbefugnis. Vor einer realen Umsetzung sind rechtliche Ausarbeitung, unabhängige Beratung und öffentliche Prüfung erforderlich.</p></div>
-<div class="notice"><strong>Transparenz zum Entwicklungsstand:</strong> VYRA ist ein Projekt in konzeptioneller und technischer Entwicklung. Diese Seite beschreibt den derzeitigen Zielrahmen, keine abgeschlossene Zertifizierung, keine staatliche Institution und keinen bereits vollständig implementierten Dienst.</div>
-</main><footer><div class="wrap"><a href="index.html">Startseite</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><p>VYRA · Protect the Core. Adapt Everything Else.</p></div></footer></body></html>
+<div class="notice"><strong>Transparenz zum Entwicklungsstand:</strong> E.X.I.T. ist ein Projekt in konzeptioneller und technischer Entwicklung. Diese Seite beschreibt den derzeitigen Zielrahmen, keine abgeschlossene Zertifizierung, keine staatliche Institution und keinen bereits vollständig implementierten Dienst.</div>
+</main><footer><div class="wrap"><a href="index.html">Startseite</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><p>E.X.I.T. · A Better Tomorrow, Together</p></div></footer></body></html>
