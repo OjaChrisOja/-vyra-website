@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08111f">
+<meta name="description" content="E.X.I.T. Workspace – interaktiver Demonstrator">
+<title>E.X.I.T. Workspace</title>
+<link rel="stylesheet" href="assets/exit-app.css">
+<script defer src="assets/exit-app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="mark">E</span><span>E.X.I.T.</span></a>
+  <div class="top-actions"><span class="mode"><i></i> DEMO-MODUS · LOKALE DATEN</span><a class="quiet-link" href="index.html">Projektseite ↗</a></div>
+</header>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="side-label">WORKSPACE</div>
+    <button class="nav-item active" data-view="overview">⌂ <span>Übersicht</span></button>
+    <div class="side-label">FUNDAMENT</div>
+    <button class="nav-item" data-view="core">◈ <span>CORE-Prüfung</span></button>
+    <button class="nav-item" data-view="governance">◎ <span>Governance</span></button>
+    <button class="nav-item" data-view="conformity">✓ <span>Conformity</span></button>
+    <button class="nav-item" data-view="glossary">≡ <span>Glossary</span></button>
+    <div class="side-label">LEBEN & SYSTEME</div>
+    <button class="nav-item" data-view="modules">◇ <span>Alle Module</span></button>
+    <button class="nav-item" data-view="resonanz">♡ <span>Resonanz</span></button>
+    <button class="nav-item" data-view="journal">▤ <span>Projektjournal</span></button>
+    <button class="nav-item" data-view="profile">◉ <span>Profil & Daten</span></button>
+    <div class="sidebar-bottom"><span class="status-dot"></span> Demonstrator aktiv<br><small>Kein Produktivkonto verbunden</small></div>
+  </aside>
+  <main class="main">
+    <div class="mobile-nav"><label for="mobileView">Bereich öffnen</label><select id="mobileView"><option value="overview">Übersicht</option><option value="core">CORE-Prüfung</option><option value="governance">Governance</option><option value="conformity">Conformity</option><option value="glossary">Glossary</option><option value="modules">Alle Module</option><option value="resonanz">Resonanz</option><option value="journal">Projektjournal</option><option value="profile">Profil & Daten</option></select></div>
+    <div class="page-head"><div><div class="eyebrow">EARTH · EXCHANGE · INNOVATION · TECHNOLOGY</div><h1 id="pageTitle">Willkommen im E.X.I.T. Workspace</h1><p id="pageIntro">Ein erster bedienbarer Arbeitsraum für Fundament, Module und Entwicklung.</p></div><span class="version">WORKSPACE 0.1 · PREVIEW</span></div>
+    <section id="view-overview" class="view active">
+      <div class="welcome panel"><div><div class="eyebrow">PROTECT THE CORE · ADAPT EVERYTHING ELSE</div><h2>Ein Fundament wird durch überprüfbare Praxis belastbar.</h2><p>Dieser Workspace macht zentrale Projektbereiche erstmals interaktiv. Deine Eingaben bleiben in diesem Browser, bis du sie exportierst oder löschst.</p><button class="primary" data-go="core">CORE-Prüfung starten</button></div><div class="orb">E<span>.</span>X<span>.</span>I<span>.</span>T</div></div>
+      <div class="stats"><article class="panel stat"><span>MODULE</span><strong>15</strong><small>Projektbereiche angelegt</small></article><article class="panel stat"><span>PRÜFUNGEN</span><strong id="checkCount">0</strong><small>Im Browser ausgeführt</small></article><article class="panel stat"><span>JOURNAL-EINTRÄGE</span><strong id="journalCount">0</strong><small>Lokal gespeichert</small></article></div>
+      <h2 class="section-title">Arbeitsbereiche</h2><div class="tile-grid" id="quickTiles"></div>
+      <div class="notice"><strong>Transparenz zum Entwicklungsstand</strong><p>Demo-Funktionen sind keine echten Benutzerkonten, keine Cloud-Datenbank und kein öffentlicher Nachrichtendienst. Dafür muss ein Backend eingerichtet und sicher konfiguriert werden.</p></div>
+    </section>
+    <section id="view-core" class="view">
+      <div class="panel content-panel"><div class="eyebrow">FOUNDATION PROTOTYPE · RULE CHECK</div><h2>CORE-Prüfung</h2><p>Beschreibe eine geplante Funktion, Entscheidung oder Systemänderung. Der Demonstrator prüft eine kleine, offen sichtbare Liste von Schutzthemen. Das Ergebnis ist eine Orientierung, keine rechtliche oder unabhängige Zertifizierung.</p>
+      <label for="proposal">Zu prüfender Vorschlag</label><textarea id="proposal" rows="5" placeholder="Beschreibe Zweck, betroffene Menschen, Daten, mögliche Risiken und Kontrollmöglichkeiten …"></textarea>
+      <div class="checklist"><label><input type="checkbox" id="humanReview" checked> Menschliche Verantwortung und Überprüfung sind vorgesehen</label><label><input type="checkbox" id="consent" checked> Teilnahme und Einwilligung sind freiwillig</label><label><input type="checkbox" id="privacy" checked> Datenschutz und Datenminimierung sind berücksichtigt</label><label><input type="checkbox" id="appeal" checked> Betroffene können Entscheidungen anfechten</label></div>
+      <button class="primary" id="runCheck">Prüfung durchführen</button><div id="checkResult" class="result" aria-live="polite"></div></div>
+    </section>
+    <section id="view-governance" class="view"><div class="panel content-panel"><div class="eyebrow">GOVERNANCE</div><h2>Rollen, Kontrolle und Rechenschaft</h2><p>Die Governance-Struktur ist als Arbeitsmodell abgebildet. Zuständigkeiten müssen später durch unabhängige Personen und verbindliche Verfahren besetzt und geprüft werden.</p><div class="role-grid"><article><b>Foundation Council</b><span>Auftrag und langfristige Ausrichtung</span></article><article><b>Core Protection Board</b><span>Schutz des unveränderlichen Kerns</span></article><article><b>Governance Council</b><span>Begrenzte operative Koordination</span></article><article><b>Independent Audit</b><span>Unabhängige Prüfung und Berichte</span></article><article><b>Public Review</b><span>Öffentliche Rückmeldung und Einspruch</span></article></div><label for="govNote">Governance-Notiz</label><textarea id="govNote" rows="3" placeholder="Offene Frage, Zuständigkeit oder Kontrollmaßnahme …"></textarea><button class="primary" id="saveGov">Notiz speichern</button><p id="govSaved" class="small"></p></div></section>
+    <section id="view-conformity" class="view"><div class="panel content-panel"><div class="eyebrow">CONFORMITY FRAMEWORK</div><h2>Konformitäts-Checkliste</h2><p>Markiere Anforderungen erst dann als erfüllt, wenn ein konkreter Nachweis existiert.</p><div id="conformityList" class="checklist"></div><button class="primary" id="saveConformity">Prüfstand speichern</button><p id="conformitySaved" class="small"></p></div></section>
+    <section id="view-glossary" class="view"><div class="panel content-panel"><div class="eyebrow">GLOSSARY</div><h2>Begriffe des Fundaments</h2><input id="glossarySearch" class="search" placeholder="Begriff suchen …"><div id="glossaryList" class="glossary-list"></div></div></section>
+    <section id="view-modules" class="view"><div class="eyebrow">SYSTEM MAP</div><h2>Alle Projektmodule</h2><p class="muted">Jeder Bereich erhält eine eigene Arbeitsfläche. Derzeit sind Beschreibungen und erste Arbeitsfunktionen vorhanden.</p><div class="module-grid" id="moduleGrid"></div></section>
+    <section id="view-resonanz" class="view"><div class="panel content-panel"><div class="eyebrow">PROJEKT RESONANZ</div><h2>Begegnung beginnt mit einem Gedanken.</h2><p>Dies ist ein privater Entwurfsraum auf deinem Gerät, kein öffentlicher Feed. Er enthält keine echten Nutzer oder Nachrichtenübermittlung.</p><label for="resTopic">Thema oder Gesprächsimpuls</label><input id="resTopic" placeholder="Worüber möchtest du dich austauschen?"><label for="resText">Dein Beitrag</label><textarea id="resText" rows="4" placeholder="Formuliere respektvoll und ohne private Daten anderer Personen …"></textarea><button class="primary" id="publishLocal">Im lokalen Entwurfsraum ablegen</button><div id="resPosts" class="post-list"></div></div></section>
+    <section id="view-journal" class="view"><div class="panel content-panel"><div class="eyebrow">PROJECT LOG</div><h2>Projektjournal</h2><label for="journalText">Neuer Eintrag</label><textarea id="journalText" rows="4" placeholder="Entscheidung, Fortschritt, offene Frage oder nächster Schritt …"></textarea><button class="primary" id="addJournal">Eintrag speichern</button><div id="journalEntries" class="journal-list"></div></div></section>
+    <section id="view-profile" class="view"><div class="panel content-panel"><div class="eyebrow">LOCAL PROFILE & DATA CONTROL</div><h2>Profil und Datenkontrolle</h2><p>Nur ein lokales Demo-Profil. Bitte hier keine sensiblen oder fremden personenbezogenen Daten eintragen.</p><label for="displayName">Anzeigename</label><input id="displayName" maxlength="60" placeholder="Demo-Name"><label for="profileAbout">Arbeitsnotiz</label><textarea id="profileAbout" rows="3" maxlength="500" placeholder="Woran arbeitest du gerade?"></textarea><button class="primary" id="saveProfile">Profil lokal speichern</button><div class="data-actions"><button id="exportData" class="secondary">Meine Daten exportieren (JSON)</button><button id="deleteData" class="danger">Lokale Demodaten löschen</button></div><p id="profileSaved" class="small"></p></div></section>
+    <footer> E.X.I.T. · A Better Tomorrow, Together <span>Lokaler Demonstrator – nicht für vertrauliche oder produktive Daten</span></footer>
+  </main>
+</div>
+</body></html>
