@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - design-refresh-dec-2026
+      - exit-functional-build
   workflow_dispatch:
 
 permissions:
